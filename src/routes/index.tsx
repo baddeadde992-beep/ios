@@ -1,10 +1,10 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 
-import nails from "@/assets/nails.jpg.asset.json";
-import reception from "@/assets/reception.webp.asset.json";
-import salon from "@/assets/salon-interior.webp.asset.json";
-import hero from "@/assets/salon-stations.webp.asset.json";
-import skin from "@/assets/skin.jpg.asset.json";
+const nails = { url: "/images/nails.jpg" };
+const reception = { url: "/images/reception.webp" };
+const salon = { url: "/images/salon-interior.webp" };
+const hero = { url: "/images/salon-stations.webp" };
+const skin = { url: "/images/skin.jpg" };
 import { ServiceRow } from "@/components/service-row";
 import {
   address,
